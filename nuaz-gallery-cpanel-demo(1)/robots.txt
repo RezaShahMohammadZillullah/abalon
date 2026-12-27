@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /erp/
+Disallow: /api/
+Disallow: /config/
+
+Sitemap: https://vartexengg.com/Demo/nuaz/sitemap.xml
